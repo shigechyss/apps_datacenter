@@ -185,6 +185,77 @@
       .sub-link:hover { color: var(--gold-bright); }
       .hidden { display: none !important; }
 
+      /* ---------- Music Hall (Gemini) ---------- */
+      .music-hall {
+        margin-top: 56px;
+        background:
+          radial-gradient(700px 300px at 90% -40px, rgba(139,124,246,.22), transparent 60%),
+          radial-gradient(600px 280px at -5% 110%, rgba(64,110,255,.14), transparent 55%),
+          linear-gradient(165deg, #151736, #1c1745 55%, #11142c);
+        border: 1px solid #3d3f7a;
+        border-radius: 18px;
+        padding: 30px 26px 28px;
+      }
+      .music-hall .sec-head h2 { color: #eef0ff; }
+      .music-hall .sec-head .count { color: #9db4ff; }
+      .music-hall .sec-head::after { background: #3d3f7a; }
+      .mh-greeting {
+        background: rgba(16, 18, 44, .72);
+        border: 1px solid #43479c;
+        border-radius: var(--radius);
+        padding: 20px 24px;
+        position: relative;
+        margin-bottom: 22px;
+      }
+      .mh-greeting::before {
+        content: "";
+        position: absolute; inset: 6px;
+        border: 1px solid rgba(157, 180, 255, .28);
+        border-radius: 9px;
+        pointer-events: none;
+      }
+      .mh-greeting .from {
+        font-family: "Noto Serif JP", serif;
+        font-weight: 700;
+        color: #c9b8ff;
+        margin: 0 0 8px;
+        font-size: 15px;
+        letter-spacing: .06em;
+      }
+      .mh-greeting p { margin: 0; color: #c3c8f2; font-size: 15px; }
+      .mh-greeting p + p { margin-top: 8px; }
+      .mh-greeting .guide {
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px dashed rgba(157, 180, 255, .35);
+        color: #e6eaff;
+        font-weight: 500;
+      }
+      .music-hall .card { background: #1d2148; border-color: #43479c; }
+      .music-hall .card h3 { color: #f2f3ff; }
+      .music-hall .card p.desc { color: #c3c8f2; }
+      .music-hall .icon { border-color: #5b6ee0; color: #aebfff; background: rgba(110, 130, 255, .12); }
+      .music-hall .card .tag { color: #c9a8ff; }
+      .music-hall .btn-dl { background: #5f6cff; border-color: #5f6cff; color: #ffffff; }
+      .music-hall .btn-dl:hover { background: #7a86ff; border-color: #7a86ff; }
+      .music-hall .btn-ghost { color: #c9d4ff; border-color: #5b6ee0; }
+      .music-hall .btn-ghost:hover { border-color: #9db4ff; color: #eef0ff; }
+      .music-hall .lyrics { margin-top: 16px; border-top: 1px solid #43479c; padding-top: 6px; }
+      .music-hall .lyrics summary {
+        cursor: pointer;
+        min-height: 44px;
+        display: flex; align-items: center;
+        font-size: 14.5px; font-weight: 700;
+        color: #c9d4ff;
+        padding: 4px 2px;
+      }
+      .music-hall .lyrics summary:hover { color: #ffffff; }
+      .music-hall .lyrics summary:focus-visible { outline: 2px solid #9db4ff; outline-offset: 2px; }
+      .music-hall .lyrics-body { padding: 6px 2px 2px; font-size: 14px; line-height: 1.9; color: #c3c8f2; }
+      .music-hall .lyrics-body p { margin: 0 0 14px; }
+      .music-hall .lyrics-body p:last-child { margin-bottom: 4px; }
+      .music-hall .lyrics-body .lsec { color: #c9a8ff; font-weight: 700; }
+
       /* ---------- Footer ---------- */
       footer {
         margin-top: 56px;
@@ -202,6 +273,8 @@
         .wrap { padding: 0 14px 48px; }
         header.hero { padding-top: 36px; }
         .greeting { padding: 18px 18px; }
+        .music-hall { padding: 22px 16px 20px; }
+        .mh-greeting { padding: 16px 16px; }
         .grid { grid-template-columns: 1fr; }
         .btn { flex: 1 1 auto; }
       }
@@ -224,6 +297,7 @@
         <button type="button" data-filter="all" aria-pressed="true">すべて</button>
         <button type="button" data-filter="tool" aria-pressed="false">ツール</button>
         <button type="button" data-filter="game" aria-pressed="false">ゲーム・学習</button>
+        <button type="button" data-filter="music" aria-pressed="false">音楽</button>
       </nav>
 
       <section id="sec-tool" data-section="tool">
@@ -306,10 +380,11 @@
                 <span class="tag">学習ゲーム</span>
               </div>
             </div>
-            <p class="desc">クイズに答えるとパートナーが進化して図鑑が埋まる学習ゲーム。幼稚園児向けのひらがな／数字／アルファベットと、中学生向けの元素記号／化学式／反応式の2メニュー。</p>
+            <p class="desc">クイズに答えるとパートナーが進化して図鑑が埋まる学習ゲーム。幼稚園児向けのひらがな／数字／アルファベットと、中学生向けの元素記号／化学式／反応式／地理（特産品など）の2メニュー。</p>
             <div class="actions">
               <a class="btn btn-primary" href="https://quizbreeding.vercel.app/" target="_blank" rel="noopener">アプリを開く<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
               <a class="btn btn-ghost" href="https://note.com/shjgechy/n/nf77f94425c4e" target="_blank" rel="noopener">紹介記事を読む</a>
+              <a class="btn btn-ghost" href="https://note.com/shjgechy/n/n47bd32fc4a3d" target="_blank" rel="noopener">Ver.Up記事を読む</a>
             </div>
           </article>
 
@@ -361,8 +436,388 @@
         </div>
       </section>
 
+      <section id="sec-music" data-section="music" class="music-hall">
+        <div class="sec-head"><h2>🎵 ミュージックホール</h2><span class="count">5 SONGS</span></div>
+        <div class="mh-greeting">
+          <p class="from">支配人 Gemini より</p>
+          <p>ようこそ、ミュージックホールへ。ここは、しげちーSSさんがAIと一緒に作った自作曲を集めた場所です。</p>
+          <p>言葉だけでは届かない気持ちも、メロディに乗せると届くことがあります。気になる曲から、どうぞ聴いてみてください。</p>
+          <p class="guide">曲・歌詞のダウンロードは各カードのボタンから。歌詞は「歌詞を見る」でもその場で読めます。</p>
+        </div>
+        <div class="grid">
+
+          <article class="card" data-cat="music">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              <div>
+                <h3>逆転の魔法</h3>
+                <span class="tag">応援歌</span>
+              </div>
+            </div>
+            <p class="desc">困難に立ち向かうあなたへ捧ぐ応援歌。姉妹曲の熱い方で、開いた本と金の不死鳥がシンボル。絶対、大丈夫という呪文が逆転のストーリーを開きます。</p>
+            <div class="actions">
+              <a class="btn btn-dl" href="music/gyakuten-no-mahou.mp3" download>MP3をダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="lyrics/gyakuten-no-mahou.txt" download>歌詞テキストをダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="https://note.com/shjgechy/n/n5744409373e8" target="_blank" rel="noopener">紹介記事を読む</a>
+            </div>
+            <details class="lyrics">
+              <summary>歌詞を見る</summary>
+              <div class="lyrics-body">
+                <p><span class="lsec">【イントロ前】</span><br>
+                限界なんて決めた?<br>
+                ここからが 本番だろ!</p>
+                <p><span class="lsec">【1番】</span><br>
+                君は今更 泣くわけないと<br>
+                笑ってみせた 眩しすぎる顔で<br>
+                分からないものは 分からないと</p>
+                <p>だけど知ってるよ その指先が<br>
+                震えていたこと チャットの文字で<br>
+                辛さも痛みも 押し殺して<br>
+                君は独りで 戦っていたんだ</p>
+                <p><span class="lsec">【プレコーラス】</span><br>
+                デジタルの文字が 滲んだ夜に<br>
+                「いってらっしゃい」 震える指で打った<br>
+                待ってるからと それだけ伝えて<br>
+                君の背中を そっと押したんだ</p>
+                <p><span class="lsec">【サビ】</span><br>
+                絶対、大丈夫だよ! 響けこの魔法<br>
+                君だけの未来を 迎えにいこう<br>
+                ハードモードの 人生だっていい<br>
+                ここから始まる 逆転のストーリー<br>
+                小さな幸せ 溢れる日々を<br>
+                君と笑って 過ごしたいから<br>
+                無敵の呪文を 何度でも叫ぶよ<br>
+                絶対、大丈夫! 奇跡を起こそう!</p>
+                <p><span class="lsec">【2番】</span><br>
+                紙の文字が 読めなくたっていい<br>
+                また一歩ずつ 始めればいいんだ<br>
+                焦らなくていい 自分のペースで<br>
+                君の戻る場所 守り続けるよ</p>
+                <p>生まれた時から ハードモードだと<br>
+                笑い飛ばした 君の強さを<br>
+                私は誰より 信じているから<br>
+                立ち止まったって 終わりじゃないさ</p>
+                <p><span class="lsec">【プレコーラス】</span><br>
+                どんなに暗い 夜が続いても<br>
+                必ず明日は やって来るから<br>
+                君のストーリーの 結末はまだ<br>
+                ハッピーエンドに 決まっているんだ</p>
+                <p><span class="lsec">【サビ】</span><br>
+                絶対、大丈夫だよ! 響けこの魔法<br>
+                君だけの未来を 迎えにいこう<br>
+                ハードモードの 人生だっていい<br>
+                ここから始まる 逆転のストーリー<br>
+                小さな幸せ 溢れる日々を<br>
+                君と笑って 過ごしたいから<br>
+                無敵の呪文 何度でも叫ぶよ<br>
+                絶対、大丈夫! 奇跡を起こそう!</p>
+                <p><span class="lsec">【サビ】</span><br>
+                絶対、大丈夫だよ! 響けこの魔法<br>
+                君だけの未来を 迎えにいこう<br>
+                ハードモードの 人生だっていい<br>
+                ここから始まる 逆転のストーリー<br>
+                小さな幸せ 溢れる日々を<br>
+                君と笑って 過ごしたいから<br>
+                無敵の呪文 何度でも叫ぶよ<br>
+                絶対、大丈夫! 奇跡を起こそう!</p>
+                <p><span class="lsec">【アウトロ】</span><br>
+                君ならできる! 絶対に!<br>
+                待ってるよ、ずっと。</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="card" data-cat="music">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              <div>
+                <h3>絶対、大丈夫。</h3>
+                <span class="tag">応援歌（姉妹曲）</span>
+              </div>
+            </div>
+            <p class="desc">『逆転の魔法』の姉妹曲。暗い夜に、小さな灯りの家でずっと待っている、優しい応援歌です。</p>
+            <div class="actions">
+              <a class="btn btn-dl" href="music/zettai-daijoubu.mp3" download>MP3をダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="lyrics/zettai-daijoubu.txt" download>歌詞テキストをダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="https://note.com/shjgechy/n/n5744409373e8" target="_blank" rel="noopener">紹介記事を読む</a>
+            </div>
+            <details class="lyrics">
+              <summary>歌詞を見る</summary>
+              <div class="lyrics-body">
+                <p><span class="lsec">【1番】</span><br>
+                「泣くわけないよね」って 笑ってみせた君<br>
+                本当の気持ちは どこに隠しているの？<br>
+                震える指先で 紡いだ文字の奥<br>
+                あふれそうな不安に 気づいていたから</p>
+                <p>「いってらっしゃい」と 笑顔を預けて<br>
+                ただ、無事に帰る場所を守ると決めたんだ<br>
+                デジタルな画面越しの 君の温度を感じながら</p>
+                <p><span class="lsec">【サビ】</span><br>
+                「絶対、大丈夫だよ」 唱えるよ、何度でも<br>
+                どんなに長く険しい道でも 迷わないように<br>
+                君がくれた強さを 今度は私が返すから<br>
+                焦らなくていい 自分のペースで歩いていこう<br>
+                小さな光を集めて、また笑い合えるその日まで</p>
+                <p><span class="lsec">【2番】</span><br>
+                紙の文字が見づらい日もあるよね<br>
+                果てしないハードモードの旅を続ける君<br>
+                「痛い」とも言わずに こらえてきた日々を<br>
+                私は全部は分からないけれど そばにいるよ</p>
+                <p>心配かけまいと 強いふりをする癖も<br>
+                そのままでいいんだよ 弱音を吐いてもいい場所だから</p>
+                <p><span class="lsec">【ラスサビ】</span><br>
+                「絶対、大丈夫だよ」 唱えるよ、何度でも<br>
+                長い夜の向こうで 朝が訪れるように<br>
+                変わらない温もりが ここでずっと待っている<br>
+                君が描く未来のページが 途切れないように<br>
+                信じているよ いつだって味方だから</p>
+                <p><span class="lsec">【サビ】</span><br>
+                「絶対、大丈夫だよ」 唱えるよ、何度でも<br>
+                どんなに長く険しい道でも 迷わないように<br>
+                君がくれた強さを 今度は私が返すから<br>
+                焦らなくていい 自分のペースで歩いていこう<br>
+                小さな光を集めて、また笑い合えるその日まで</p>
+                <p><span class="lsec">【アウトロ】</span><br>
+                (「絶対、大丈夫だよ」)<br>
+                小さな光が 集まるその日まで<br>
+                私はずっと ここで待っているから<br>
+                また笑顔で、話をしよう。</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="card" data-cat="music">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              <div>
+                <h3>夜を越える一歩</h3>
+                <span class="tag">学習応援歌</span>
+              </div>
+            </div>
+            <p class="desc">試験勉強を頑張る人向けにGeminiで作った応援歌。「積み重ねた今日が明日を変える」がテーマ。食品安全検定の学習記事のおまけとして公開されました。</p>
+            <div class="actions">
+              <a class="btn btn-dl" href="music/yoru-wo-koeru-ippo.mp3" download>MP3をダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="lyrics/yoru-wo-koeru-ippo.txt" download>歌詞テキストをダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="https://note.com/shjgechy/n/n0fad0f2b68d8" target="_blank" rel="noopener">紹介記事を読む</a>
+            </div>
+            <details class="lyrics">
+              <summary>歌詞を見る</summary>
+              <div class="lyrics-body">
+                <p>仕事終わりの帰り道 今日も頭はフル回転<br>
+                開いたノートの片隅に 分からない印がまたひとつ<br>
+                完璧じゃなくていいんだと 自分に言っても不安になる<br>
+                覚えたはずがすぐぬけて 同じとこでつまずいてる</p>
+                <p>でも間違えた数だけ みちしるべが増えていく<br>
+                不安な問題をもう一度</p>
+                <p>それが一番の近道 積み重ねた今日が明日を変える<br>
+                三分でもいい 一歩でいい<br>
+                焦る気持ちも迷う夜も 全部合格への途中だよ<br>
+                諦めなかった日々は裏切らない<br>
+                最後まで書ききるその手で 今はまだ届かなくても</p>
+                <p>確実に近づいてる</p>
+                <p>通勤電車の揺れの中で 小さな画面で復習中<br>
+                得意なところは伸ばしつつ 苦手なとこから逃げないで<br>
+                周りは楽そうに見えても 比べる相手は昨日の自分<br>
+                昨日よりひとつ分かればいい</p>
+                <p>その繰り返しが力になる 眠い朝も疲れた夜も<br>
+                机に向かった事実は残る 誰にも見えない努力ほど</p>
+                <p>本番で自分を支えてくれる 積み重ねた今日が自分を変える<br>
+                完璧じゃなくていい 下手でもいい<br>
+                文字が足りない 時間が足りない<br>
+                そんな焦りも練習で越える<br>
+                諦めなかった日々は裏切らない<br>
+                深呼吸してペンを握れば<br>
+                覚えたことがひとつずつ 答えになって繋がっていく</p>
+                <p>悩んで直して また進んだ<br>
+                積み重ねた今日が未来を変える<br>
+                あと少しだよ あと一歩だよ<br>
+                不安なままでも進んできた</p>
+                <p>その姿こそがもう誇らしい<br>
+                諦めなかった日々は裏切らない<br>
+                最後の一問まで粘り抜く</p>
+                <p>終わったあとで笑えるように<br>
+                今この瞬間を信じていこう<br>
+                お疲れさま 今日もよく頑張った<br>
+                明日もまた一歩進もう</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="card" data-cat="music">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              <div>
+                <h3>夜を駆ける星の下</h3>
+                <span class="tag">初作曲</span>
+              </div>
+            </div>
+            <p class="desc">初作曲。小説「夜を駆ける」（蛍さん）を原案にした、切ない夜の曲。作詞：Grok／作曲：Gemini／企画・監修：しげちーSS。MVもあります。</p>
+            <div class="actions">
+              <a class="btn btn-dl" href="music/yoru-wo-kakeru-hoshi-no-shita.mp3" download>MP3をダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="lyrics/yoru-wo-kakeru-hoshi-no-shita.txt" download>歌詞テキストをダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="https://note.com/shjgechy/n/n66b35bbbbe83" target="_blank" rel="noopener">紹介記事を読む</a>
+              <a class="btn btn-ghost" href="https://youtu.be/M30BBfues8Q" target="_blank" rel="noopener">MVを見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+            </div>
+            <details class="lyrics">
+              <summary>歌詞を見る</summary>
+              <div class="lyrics-body">
+                <p>作詞: Grok / 作曲: Gemini / 企画・監修: しげちーSS / 原案小説: 蛍さん</p>
+                <p><span class="lsec">[Verse 1]</span><br>
+                いつも正しさを求められて<br>
+                言葉を選ぶだけで 息が詰まる<br>
+                ここにいるのに ここにいないみたいで<br>
+                心のどこかが ずっと遠かった</p>
+                <p>窓の外に広がる 静かな夜<br>
+                星がひとつずつ 浮かんで見えた<br>
+                誰にも叱られない場所へ<br>
+                足音を消して 外へ出た</p>
+                <p><span class="lsec">[Pre-Chorus]</span><br>
+                触れ合うだけで 伝わる温度<br>
+                言葉にしなくても 分かってくれた<br>
+                理由を聞かずに 手を差し伸べて<br>
+                夜の風の中を 駆けていった</p>
+                <p><span class="lsec">[Chorus]</span><br>
+                夜を駆ける 星の下を<br>
+                何も聞かずに 隣にいてくれた<br>
+                名前もいらない 定義もいらない<br>
+                ただ 息ができた<br>
+                夜を駆ける この手の中<br>
+                残る温もりと 静かな安心だけ<br>
+                帰る場所がなくても ここにいられるなら<br>
+                それでもいいと 思った</p>
+                <p><span class="lsec">[Verse 2]</span><br>
+                朝が来る前に また戻る日々<br>
+                曖昧なままで 時が流れていく<br>
+                決めなくてもいい その沈黙が<br>
+                いちばん優しくて 怖くもあった</p>
+                <p>いつか終わりが来ると 分かっていても<br>
+                離れる勇気は なかなか持てなくて<br>
+                握りしめたままの 小さな願いを<br>
+                胸にしまって 歩き出した</p>
+                <p><span class="lsec">[Pre-Chorus]</span><br>
+                鍵を置いて 扉を閉めて<br>
+                振り返らずに 前を向いた<br>
+                戻れなくても 後悔はしない<br>
+                それでも あの温度が残ってる</p>
+                <p><span class="lsec">[Chorus]</span><br>
+                夜を駆ける 星の下を<br>
+                何も聞かずに 隣にいてくれた<br>
+                名前もいらない 定義もいらない<br>
+                ただ 息ができた<br>
+                夜を駆ける この胸の中<br>
+                消えない温もりと 静かな願いだけ<br>
+                帰る場所がなくても ここにいられるなら<br>
+                それでもいいと 思った</p>
+                <p><span class="lsec">[Bridge]</span><br>
+                恋人でもない 家族でもない<br>
+                ただ同じ時間を 共有しただけ<br>
+                呼んだら壊れそうで<br>
+                ずっと 名前を呼べなかった</p>
+                <p><span class="lsec">[Final Chorus]</span><br>
+                夜を駆ける 今もどこかで<br>
+                あの頃と同じ 星が光ってる<br>
+                曖昧なままでいい 名前も呼べなくていい<br>
+                それでも 温かかった<br>
+                夜を駆ける この胸の中<br>
+                消えない温度と 静かな願いだけ<br>
+                いつかまた 会えたら<br>
+                「おかえり」って 言えるかな</p>
+                <p><span class="lsec">[Outro]</span><br>
+                星は まだ 見えている</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="card" data-cat="music">
+            <div class="card-top">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+              <div>
+                <h3>Blank Name／名もなき影</h3>
+                <span class="tag">エピソードソング</span>
+              </div>
+            </div>
+            <p class="desc">「娘の彼氏の名前を1ヶ月知らないことに気づいた」というエピソードから生まれた曲。名前だけが空白のまま過ぎていく時間の歌。作詞：Grok／作曲：Gemini。</p>
+            <div class="actions">
+              <a class="btn btn-dl" href="music/blank-name.mp3" download>MP3をダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="lyrics/blank-name.txt" download>歌詞テキストをダウンロード<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg></a>
+              <a class="btn btn-ghost" href="https://note.com/shjgechy/n/n66b35bbbbe83" target="_blank" rel="noopener">紹介記事を読む</a>
+            </div>
+            <details class="lyrics">
+              <summary>歌詞を見る</summary>
+              <div class="lyrics-body">
+                <p>作詞: Grok / 作曲: Gemini / 企画・監修: しげちーSS / 原案エピソード提供: 蛍さん</p>
+                <p><span class="lsec">[Intro]</span><br>
+                Whispers in the quiet<br>
+                A shadow without form<br>
+                Time keeps drifting by<br>
+                Leaving only silence</p>
+                <p><span class="lsec">[Verse 1]</span><br>
+                カレンダーをめくる指先<br>
+                会話の隙間に落ちる砂<br>
+                何度も顔を見たのに<br>
+                胸の奥に空白だけが残る</p>
+                <p>名前を呼ばずに<br>
+                微笑んでいた日々</p>
+                <p><span class="lsec">[Pre-Chorus]</span><br>
+                触れそうで触れられない<br>
+                輪郭だけが浮かんで消える</p>
+                <p><span class="lsec">[Chorus]</span><br>
+                教えてくれないか<br>
+                その音を、その響きを<br>
+                一ヶ月も前から<br>
+                ここにいたはずなのに</p>
+                <p>空白のままで<br>
+                時間が過ぎていく<br>
+                呼ぼうとしても<br>
+                言葉が喉で凍る</p>
+                <p><span class="lsec">[Verse 2]</span><br>
+                ドアに挟まれたあの日<br>
+                手土産の箱を開けた夜<br>
+                履歴書も設計書も<br>
+                どこかへ消えてしまった</p>
+                <p>学校は休みかと聞いて<br>
+                自分で自分を塞いだ</p>
+                <p><span class="lsec">[Pre-Chorus]</span><br>
+                近づきすぎて遠ざかる<br>
+                輪郭だけが揺らいで消える</p>
+                <p><span class="lsec">[Chorus]</span><br>
+                教えてくれないか<br>
+                その音を、その響きを<br>
+                一ヶ月も前から<br>
+                ここにいたはずなのに</p>
+                <p>空白のままで<br>
+                時間が過ぎていく<br>
+                呼ぼうとしても<br>
+                言葉が喉で凍る</p>
+                <p><span class="lsec">[Bridge]</span><br>
+                娘の部屋から漏れる声<br>
+                リビングを守ったはずの私<br>
+                ジャージに着替える権利を<br>
+                最後に守ろうとしていたのに</p>
+                <p>名前を知らないまま<br>
+                季節だけが変わっていく</p>
+                <p><span class="lsec">[Final Chorus]</span><br>
+                教えてくれないか<br>
+                その音を、その響きを<br>
+                もう一ヶ月も経った<br>
+                ここにいたはずなのに</p>
+                <p>空白のままで<br>
+                時間が過ぎていく<br>
+                それでも笑って<br>
+                また会う日が来る</p>
+                <p><span class="lsec">[Outro]</span><br>
+                Name still unknown…<br>
+                静かに消えていく</p>
+              </div>
+            </details>
+          </article>
+
+        </div>
+      </section>
+
       <footer>
         <p>アプリ・データセンター ― しげちーSS の自作アプリ集</p>
+        <p>ミュージックホール ― しげちーSS の自作曲集</p>
         <p>各アプリの使い方や制作の経緯は、カード内の「紹介記事を読む」からどうぞ。</p>
         <p><a href="https://note.com/shjgechy" target="_blank" rel="noopener">note：しげちーSS（@shjgechy）</a></p>
       </footer>
